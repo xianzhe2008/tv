@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "revision": 1,
-  "build": 31,
-  "version": "4.4.0",
-  "bytes": 1431041,
-  "sha256": "b3dfabc76c4c1050de58a500e8ee62d5d06e3bc0446a7bfaddf6f25c8e823761",
-  "notes": "一键部署 Aerial、断线复核、返回前台重连、云端更新和电视常显设置。部分电视需要手动确认安装。",
+  "revision": 2,
+  "build": 32,
+  "version": "4.4.1",
+  "bytes": 1480130,
+  "sha256": "5c84c7a737b8401bd6213f3bed2ab34452df74d36647f75e5bc24d887b21320b",
+  "notes": "修复传完 APK 后因读不到文件大小而停止的问题。优先用 ADB 核对，必要时回读 Aerial 比对 SHA-256。部分电视仍需在屏幕上确认安装。",
   "fileFirstBrands": [
     "小米/Redmi"
   ],
