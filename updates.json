@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "build": 31,
+  "version": "4.4.0",
+  "bytes": 1431041,
+  "sha256": "b3dfabc76c4c1050de58a500e8ee62d5d06e3bc0446a7bfaddf6f25c8e823761",
+  "notes": "一键部署 Aerial、断线复核、返回前台重连、云端更新和电视常显设置。部分电视需要手动确认安装。",
+  "fileFirstBrands": [
+    "小米/Redmi"
+  ],
+  "releases": [
+    {
+      "package": "app.orchard.tv",
+      "version": "v2.33",
+      "tag": "v2.33",
+      "asset": "aerial-standard.apk",
+      "bytes": 3273085,
+      "sha256": "91e8ed8e9c68d0351b6f4fcad0a0f16b8471cc9896923138b5172858d40d8ad9"
+    }
+  ]
+}
