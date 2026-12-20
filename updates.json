@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "revision": 3,
-  "build": 34,
-  "version": "4.4.3",
-  "bytes": 5422104,
-  "sha256": "6819b244ba0455ef409b4779672316956cc318d74ac9eff33cc726c7899d48a1",
-  "notes": "内置 Aerial 标准版和 Lite，可通过局域网部署。TCL 优先写入安装会话。已知广告组件可在本次连接内恢复。",
+  "revision": 4,
+  "build": 35,
+  "version": "4.4.4",
+  "bytes": 8373916,
+  "sha256": "880cb17e6a1e23337acae4b8a8280c6dc81ede38ebbdfcaad2130599a551971e",
+  "notes": "新增离线 Aerial 守护版，手动选择，不自动替换同包名应用。守护版不能设为标准 HOME。",
   "fileFirstBrands": [
     "小米/Redmi"
   ],
