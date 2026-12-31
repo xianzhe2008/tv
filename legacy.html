@@ -34,7 +34,22 @@
 <li>使用自己的有效证书签名后安装。部分签名工具的导入兼容性仍待实机确认。</li>
 </ol>
 <details><summary>查看 SHA-256 校验值</summary><code id="digest">880cb17e6a1e23337acae4b8a8280c6dc81ede38ebbdfcaad2130599a551971e</code></details>
-<details><summary>回退到旧版</summary><a href="./TVTools-4.4.3-34-Compat.ipa" download>下载 4.4.3</a><small>本页校验仅适用于 4.4.4。</small></details><footer>永久免费，谨防倒卖。反馈问题时请遮住 UDID、证书信息和设备地址。</footer>
+<details><summary>回退到旧版</summary><a href="./TVTools-4.4.3-34-Compat.ipa" download>下载 4.4.3</a><small>本页校验仅适用于 4.4.4。</small></details><style>
+#visitors{width:100%;margin:32px auto;padding:clamp(16px,3vw,28px);border-radius:26px;background:linear-gradient(130deg,#112d35,#134a49);color:white;text-align:left;box-sizing:border-box}
+#visitors h2{font-size:21px;margin:0 0 17px;color:white}
+#visitors .numbers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+#visitors .numbers div{background:#ffffff0f;border:1px solid #ffffff14;border-radius:16px;padding:12px 14px;font-size:13px;color:#d3e9e7}
+#visitors b{display:block;color:#8ff5dc;font-size:clamp(21px,3vw,32px);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+#visitors p,#visitors output{margin:12px 0 0;color:#b8d3d2;font-size:12px;line-height:1.65}
+#visitors label{font-size:13px;display:inline-flex;align-items:center;gap:5px;margin:12px 14px 0 0}
+#visitors input{accent-color:#65dbc4;display:inline-block;width:18px;height:18px}
+@media(max-width:640px){#visitors .numbers{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section id="visitors"><h2>累计访客</h2><div class="numbers"><div>官网浏览器<b data-counter="web">—</b></div><div>iPhone<b data-counter="ios">—</b></div><div>安卓手机<b data-counter="android">—</b></div><div>电视助手<b data-counter="tv">—</b></div></div>
+<p>官网按浏览器去重，应用仅统计开启此功能的安装。清除数据或重装可能重复。数字从本功能上线开始估算，公开计数仅供参考。</p>
+<p>统计由 CountAPI 提供，服务会收到请求 IP 和平台类别。关闭后本浏览器停止请求，不影响下载。</p>
+<label><input type="checkbox">参与网站统计</label><output></output></section><script defer src="audience.js"></script>
+<footer>永久免费，谨防倒卖。反馈问题时请遮住 UDID、证书信息和设备地址。</footer>
 </main>
 <script>
 const picker=document.querySelector('input'),result=document.querySelector('output');
@@ -58,5 +73,6 @@ if(window.crypto && window.crypto.subtle && window.File && File.prototype.arrayB
 </script>
 </body>
 </html>
+
 
 
